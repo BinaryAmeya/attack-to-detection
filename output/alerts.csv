@@ -1,0 +1,2 @@
+ip_address,failed_attempts,users_targeted,time_window_seconds,threat_type,severity
+203.0.113.50,8,1,70,Brute Force,HIGH
