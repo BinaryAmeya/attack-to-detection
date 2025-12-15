@@ -1,92 +1,42 @@
-\# Attack-to-Detection Simulation Project
+# Attack to Detection
 
+## Overview
+This project demonstrates how real-world attacks translate into logs and how those logs are converted into detections by a Security Operations Center (SOC).
 
-
-\## Overview
-
-This project demonstrates how suspicious authentication behavior can be
-
-simulated and detected using defensive, rule-based logic.
-
-
-
-Rather than attacking real systems, the project safely generates synthetic
-
-log data to model attacker behavior and applies detection rules similar to
-
-those used in Security Operations Centers (SOC).
-
-
+The focus is **defensive security**, not exploitation.
 
 ---
 
-
-
-\## Simulation
-
-The simulation generates:
-
-\- Normal user login behavior
-
-\- Rapid failed login attempts from a single IP
-
-\- Patterns resembling brute-force attacks
-
-
+## What This Project Shows
+- How attacks generate telemetry
+- How logs capture attacker behavior
+- How detection logic is derived from evidence
 
 ---
 
-
-
-\## Detection Logic
-
-\- Filters failed authentication attempts
-
-\- Correlates IP addresses and usernames
-
-\- Flags high-frequency failures
-
-\- Assigns severity and threat labels
-
-
+## Workflow
+Attack Simulation → Log Generation → Detection Logic → Findings
 
 ---
 
-
-
-\## Tools Used
-
-\- Python
-
-\- Pandas
-
-\- CSV log analysis
-
-
+## Why This Matters
+Most security failures happen because teams do not understand how attacks look in logs. This project closes that gap.
 
 ---
 
-
-
-\## Outcome
-
-The project successfully demonstrates how attack patterns appear in logs
-
-and how they can be detected using structured analysis.
-
-
+## Scope & Ethics
+- No real systems are attacked
+- No privilege escalation
+- No bypassing security controls
 
 ---
 
+## Intended Audience
+- SOC Analysts
+- Blue Team Engineers
+- Students preparing for cybersecurity roles
 
+---
 
-\## Disclaimer
-
-This project is purely defensive and educational.
-
-No real systems or networks are attacked.
-
-
-
-
-
+## License
+MIT
